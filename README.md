@@ -35,15 +35,28 @@ that let one person operate like an entire team.
 
 ---
 
+## Selected work
+
+| | 项目 | 是什么 |
+|---|---|---|
+| 🐝 | **[RevHive](https://github.com/jovian-zhibai/RevHive)** | 九个 AI 审查员并行扫 PR，去重成一个风险分和一份清单；带确定性治理门禁（`pip install revhive-ai`） |
+| 📓 | **[SoulJian.cn](https://www.souljian.cn)** | 网络安全实战笔记，190+ 篇漏洞复现与应急响应，每篇给可复制的命令和判定基线 |
+| 🛠 | **[mcp-database](https://github.com/jovian-zhibai/mcp-database)** | 只读 MCP server，让模型安全查询数据库结构与样例数据 |
+| 📱 | **[ai-api-debug-console](https://github.com/SoulJian03/ai-api-debug-console)** | 浏览器里的 AI API 调试台，多后端切换与请求对比 |
+
 <br>
+
+---
+
+<br><br>
 
 <!-- 社交链接 -->
 <a href="https://github.com/jovian-zhibai">
   <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 &nbsp;
-<a href="https://twitter.com">
-  <img src="https://img.shields.io/badge/Twitter-0d1117?style=for-the-badge&logo=x&logoColor=white" />
+<a href="https://www.souljian.cn">
+  <img src="https://img.shields.io/badge/Blog-0d1117?style=for-the-badge&logo=rss&logoColor=white" />
 </a>
 
 <br><br>
